@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Orbit Agent Pay — Judge Panel</title>
+  <style>
+    body { font-family: ui-sans-serif, system-ui; max-width: 720px; margin: 2rem auto; padding: 0 1rem; background: #0b1220; color: #e8eefc; }
+    h1 { font-size: 1.4rem; }
+    .card { border: 1px solid #243049; border-radius: 12px; padding: 1rem 1.2rem; margin: 1rem 0; background: #121a2b; }
+    code, pre { background: #0a0f1a; padding: 0.2rem 0.4rem; border-radius: 6px; }
+    pre { padding: 0.8rem; overflow: auto; }
+    .ok { color: #5dffa8; }
+    .muted { color: #9db0d0; }
+  </style>
+</head>
+<body>
+  <h1>Orbit Agent Pay — static judge panel</h1>
+  <p class="muted">Zero-dependency visualization of the agent escrow story. Run <code>oap demo-e2e</code> locally for live JSON.</p>
+  <div class="card">
+    <strong>1. Sponsor Agent</strong> creates &amp; funds a job on Soroban.
+  </div>
+  <div class="card">
+    <strong>2. Worker Agent</strong> finishes work, submits <code>sha256(deliverable)</code>.
+  </div>
+  <div class="card">
+    <strong>3. Sponsor Agent</strong> verifies off-chain and <span class="ok">releases</span> payment — or capital refunds on timeout.
+  </div>
+  <div class="card">
+    <pre>oap demo-e2e
+oap mcp-serve   # MCP tools: oap_hash, oap_demo_e2e, oap_status
+cargo test --workspace</pre>
+  </div>
+</body>
+</html>

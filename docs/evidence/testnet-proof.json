@@ -1,0 +1,30 @@
+{
+  "network": "Stellar Testnet",
+  "deployer_public": "GCFVOPG6FWA5O5GDDOBPNF4O6G5BKSMXEABXZVHNJV4CQIFTHMEGDFTY",
+  "contract_id": "CALER3GKFNVYAI7M3TVVLRJNP7RWCLYDJEAM6RSU3T27JOXD7HWSKVHD",
+  "wasm_hash": "9d3a1079a8a3040fac5f96d9d7fd642c341b8bb4aa78ddd187a37b0ff216d386",
+  "result_hash": "5575e03f1c502b036447f905d5c844e322fa8dbea60acf4ab14d8f850f03d982",
+  "flow": {
+    "wasm_upload": "667c29cf0d7c56403d069d532d4c612d49cc23c9b87a7c89b311778191077bf2",
+    "init": "ede27a835ffd323b3ed0464f928522c2969bbaf7be8550a6812edfecdcc877ad",
+    "fund": "704457350b293791cb89a423b40e25715eadd5d14c317ed32df1a43bef1b9d23",
+    "submit": "290a1e5b8ad0938e1bef5b6fb20099c9b59892731a2941b87e04cdbef407f5ac",
+    "release": "038f9829ccd35efef9e1bd86c0c5bdcb464e50cec7e9aa5dc6e353770862f73a",
+    "getjob": "dcddfbc72334835f73b33427fd8b31b98d46ef53c02fa4bd50977d37f83c76e3"
+  },
+  "links": {
+    "wasm_upload": "https://stellar.expert/explorer/testnet/tx/667c29cf0d7c56403d069d532d4c612d49cc23c9b87a7c89b311778191077bf2",
+    "init": "https://stellar.expert/explorer/testnet/tx/ede27a835ffd323b3ed0464f928522c2969bbaf7be8550a6812edfecdcc877ad",
+    "fund": "https://stellar.expert/explorer/testnet/tx/704457350b293791cb89a423b40e25715eadd5d14c317ed32df1a43bef1b9d23",
+    "submit": "https://stellar.expert/explorer/testnet/tx/290a1e5b8ad0938e1bef5b6fb20099c9b59892731a2941b87e04cdbef407f5ac",
+    "release": "https://stellar.expert/explorer/testnet/tx/038f9829ccd35efef9e1bd86c0c5bdcb464e50cec7e9aa5dc6e353770862f73a",
+    "getjob": "https://stellar.expert/explorer/testnet/tx/dcddfbc72334835f73b33427fd8b31b98d46ef53c02fa4bd50977d37f83c76e3"
+  },
+  "previous_instance": {
+    "contract_id": "CDBLQGLPPEAHQ4LB64XHNJSKWCJUCBAHN23N77IR2R673SGWDTGTYGGD",
+    "release_tx": "5e643539eb55e99cbb73ae8163479d1aaabb4e0536c49addcfe5cf49b28b6d61",
+    "get_job_tx": "e1e60f15b4bb9f99bdfdc8b99ed903469f7fce6ef12c8591b46a6a6af0bdd0bb"
+  },
+  "contract_lab": "https://lab.stellar.org/r/testnet/contract/CALER3GKFNVYAI7M3TVVLRJNP7RWCLYDJEAM6RSU3T27JOXD7HWSKVHD",
+  "contract_expert": "https://stellar.expert/explorer/testnet/contract/CALER3GKFNVYAI7M3TVVLRJNP7RWCLYDJEAM6RSU3T27JOXD7HWSKVHD"
+}

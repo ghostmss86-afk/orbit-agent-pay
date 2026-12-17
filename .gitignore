@@ -1,0 +1,13 @@
+/target
+**/*.rs.bk
+.oap-state.json
+.DS_Store
+*.pem
+*.key
+.env
+.env.*
+**/identity/
+**/*secret*
+**/*SECRET*
+friendbot.json
+generate.log

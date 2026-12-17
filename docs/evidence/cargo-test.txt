@@ -1,0 +1,21 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s
+     Running unittests src/lib.rs (target/debug/deps/agent_escrow-e1bfa4dfa7a965e0)
+
+running 6 tests
+test test::reject_zero_amount ... ok
+test test::reject_submit_when_not_funded ... ok
+test test::reject_double_init ... ok
+test test::sponsor_refund_before_submit ... ok
+test test::timeout_refund_without_sponsor_after_deadline ... ok
+test test::happy_path_release ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (target/debug/deps/oap-60b21d5fb3648dee)
+
+running 2 tests
+test tests::hash_known_vector_abc ... ok
+test tests::simulator_happy_path ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
